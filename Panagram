@@ -1,0 +1,14 @@
+import java.util.*;
+public class Main{
+    public static void main(String []args){
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine().toLowerCase();
+        for(char i='a';i<='z';i++){
+            if(str.indexOf(i)==-1){
+                System.out.println("Not a panagram");
+                return;
+            }
+        }
+        System.out.println("Panagram");
+    }
+}
